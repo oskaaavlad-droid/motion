@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+output/          # rendered artifacts (mp4/mov/preview frames) — regenerate via render.py
+player/*.mp4     # deliverable copy — see output/ (gitignored) or re-render
