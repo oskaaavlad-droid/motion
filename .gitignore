@@ -1,0 +1,16 @@
+# Installed agent skills (vendored, ~17MB of bundled music/SFX — not part of this repo)
+.agents/
+.claude/
+
+# /brag output
+brag-output*/
+
+# Reference site clones (working copies, not ours to publish)
+.refs/
+
+# HyperFrames scratch artifacts (snapshots, check reports)
+.hyperframes/
+
+# Scratch image research from earlier tasks
+image-search/
+images/

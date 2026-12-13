@@ -1,0 +1,16 @@
+{
+  "name": "utmp-promo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.10.39 preview",
+    "check": "npx --yes hyperframes@0.10.39 check",
+    "render": "npx --yes hyperframes@0.10.39 render",
+    "share": "npx --yes hyperframes@0.10.39 share"
+  },
+  "dependencies": {
+    "@fontsource/manrope": "^5.3.2",
+    "@fontsource/nunito": "^5.3.1",
+    "gsap": "^3.15.0"
+  }
+}

@@ -1,0 +1,73 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #fefefe; overflow: hidden; }
+    .pc { position: absolute; }
+    #lg-u { left: 430.5px; top: 362px; width: 243px; height: 300px; z-index: 2; }
+    #lg-t { left: 672px; top: 362px; width: 231px; height: 300px; z-index: 2; }
+    #lg-m { left: 889.5px; top: 362px; width: 318px; height: 300px; z-index: 2; }
+    #lg-p { left: 1207.5px; top: 362px; width: 225px; height: 300px; z-index: 2; }
+    #lg-w-ubilart { left: 454.5px; top: 675.5px; width: 186px; height: 31.5px; z-index: 2; }
+    #lg-w-technology { left: 649.5px; top: 675.5px; width: 286.5px; height: 31.5px; z-index: 2; }
+    #lg-w-amp { left: 949.5px; top: 675.5px; width: 30px; height: 31.5px; z-index: 2; }
+    #lg-w-media { left: 996px; top: 675.5px; width: 138px; height: 31.5px; z-index: 2; }
+    #lg-w-production { left: 1149px; top: 675.5px; width: 277.5px; height: 31.5px; z-index: 2; }
+    #lg-swoosh { left: 387px; top: 372.5px; width: 1146px; height: 279px; z-index: 3; }
+    #lg-play { left: 538.5px; top: 524px; width: 39px; height: 46.5px; z-index: 4; }
+    #lg-full { left: 165px; top: -232px; width: 1536px; height: 1536px; z-index: 5; }
+    #w-exit { position: absolute; inset: 0; z-index: 60; background: linear-gradient(105deg, #3b5bff 0%, #7a4bf3 42%, #a44bf5 58%, #ff7a5c 100%); }
+  </style>
+
+  <div id="root" data-composition-id="logo" data-width="1920" data-height="1080">
+      <div id="w-exit" class="clip" data-start="0" data-duration="0.4" data-track-index="2" data-track-kind="graphics"></div>
+    <img id="lg-u" class="pc clip" src="assets/logo/letter_u.png" data-start="0.55" data-duration="8.95" data-track-index="1" alt="" />
+    <img id="lg-t" class="pc clip" src="assets/logo/letter_t.png" data-start="1.25" data-duration="8.25" data-track-index="1" alt="" />
+    <img id="lg-m" class="pc clip" src="assets/logo/letter_m.png" data-start="2.55" data-duration="6.95" data-track-index="1" alt="" />
+    <img id="lg-p" class="pc clip" src="assets/logo/letter_p.png" data-start="3.15" data-duration="6.35" data-track-index="1" alt="" />
+
+    <img id="lg-w-ubilart" class="pc clip" src="assets/logo/word_ubilart.png" data-start="0.75" data-duration="8.75" data-track-index="2" alt="" />
+    <img id="lg-w-technology" class="pc clip" src="assets/logo/word_technology.png" data-start="1.45" data-duration="8.05" data-track-index="2" alt="" />
+    <img id="lg-w-amp" class="pc clip" src="assets/logo/word_amp.png" data-start="1.95" data-duration="7.55" data-track-index="2" alt="" />
+    <img id="lg-w-media" class="pc clip" src="assets/logo/word_media.png" data-start="2.75" data-duration="6.75" data-track-index="2" alt="" />
+    <img id="lg-w-production" class="pc clip" src="assets/logo/word_production.png" data-start="3.35" data-duration="6.15" data-track-index="2" alt="" />
+
+    <img id="lg-swoosh" class="pc clip" src="assets/logo/swoosh.png" data-start="4.15" data-duration="5.35" data-track-index="3" alt="" />
+    <img id="lg-play" class="pc clip" src="assets/logo/play.png" data-start="5.5" data-duration="4" data-track-index="4" alt="" />
+    <img id="lg-full" data-layout-allow-overflow class="pc clip" src="assets/logo/full.png" data-start="6.7" data-duration="2.8" data-track-index="5" alt="" />
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    const pop = { scale: 0.45, opacity: 0 };
+    tl.fromTo("#w-exit", { xPercent: 0 }, { xPercent: 120, duration: 0.35, ease: "power2.in" }, 0);
+
+    const popTo = { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(2.2)", transformOrigin: "50% 50%" };
+    tl.fromTo("#lg-u", pop, popTo, 0.55);
+    tl.fromTo("#lg-t", pop, popTo, 1.25);
+    tl.fromTo("#lg-m", pop, popTo, 2.55);
+    tl.fromTo("#lg-p", pop, popTo, 3.15);
+
+    const wIn = { y: 16, opacity: 0 };
+    const wTo = { y: 0, opacity: 1, duration: 0.32, ease: "power2.out" };
+    tl.fromTo("#lg-w-ubilart", wIn, wTo, 0.75);
+    tl.fromTo("#lg-w-technology", wIn, wTo, 1.45);
+    tl.fromTo("#lg-w-amp", { scale: 0.3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.32, ease: "back.out(3)", transformOrigin: "50% 50%" }, 1.95);
+    tl.fromTo("#lg-w-media", wIn, wTo, 2.75);
+    tl.fromTo("#lg-w-production", wIn, wTo, 3.35);
+
+    tl.fromTo("#lg-swoosh",
+      { clipPath: "inset(0px 100% 0px 0px)" },
+      { clipPath: "inset(0px 0% 0px 0px)", duration: 1.15, ease: "power2.inOut" },
+      4.15);
+
+    tl.fromTo("#lg-play",
+      { scale: 0, opacity: 0 },
+      { scale: 1, opacity: 1, duration: 0.38, ease: "back.out(3)", transformOrigin: "50% 50%" },
+      5.5);
+
+    tl.fromTo("#lg-full", { opacity: 0 }, { opacity: 1, duration: 0.28, ease: "power1.out" }, 6.7);
+
+    window.__timelines["logo"] = tl;
+    tl.seek(0);
+  </script>
+</template>

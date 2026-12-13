@@ -1,0 +1,97 @@
+{
+ "size": [
+  1024,
+  1024
+ ],
+ "bg": "#FEFEFE",
+ "letters": [
+  {
+   "id": "u",
+   "x": 177,
+   "y": 396,
+   "w": 162,
+   "h": 200,
+   "file": "letter_u.png"
+  },
+  {
+   "id": "t",
+   "x": 338,
+   "y": 396,
+   "w": 154,
+   "h": 200,
+   "file": "letter_t.png"
+  },
+  {
+   "id": "m",
+   "x": 483,
+   "y": 396,
+   "w": 212,
+   "h": 200,
+   "file": "letter_m.png"
+  },
+  {
+   "id": "p",
+   "x": 695,
+   "y": 396,
+   "w": 150,
+   "h": 200,
+   "file": "letter_p.png"
+  }
+ ],
+ "words": [
+  {
+   "id": "ubilart",
+   "x": 193,
+   "y": 605,
+   "w": 124,
+   "h": 21,
+   "file": "word_ubilart.png"
+  },
+  {
+   "id": "technology",
+   "x": 323,
+   "y": 605,
+   "w": 191,
+   "h": 21,
+   "file": "word_technology.png"
+  },
+  {
+   "id": "amp",
+   "x": 523,
+   "y": 605,
+   "w": 20,
+   "h": 21,
+   "file": "word_amp.png"
+  },
+  {
+   "id": "media",
+   "x": 554,
+   "y": 605,
+   "w": 92,
+   "h": 21,
+   "file": "word_media.png"
+  },
+  {
+   "id": "production",
+   "x": 656,
+   "y": 605,
+   "w": 185,
+   "h": 21,
+   "file": "word_production.png"
+  }
+ ],
+ "swoosh": {
+  "x": 148,
+  "y": 403,
+  "w": 764,
+  "h": 186,
+  "file": "swoosh.png"
+ },
+ "play": {
+  "x": 249,
+  "y": 504,
+  "w": 26,
+  "h": 31,
+  "file": "play.png"
+ }
+}
