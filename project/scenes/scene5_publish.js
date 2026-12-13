@@ -171,9 +171,9 @@ export function renderScene5(ctx, rig, localT, assets) {
     ctx.fill()
 
     ctx.fillStyle = '#4ADE80'
-    ctx.font = `700 18px ${FONT}`
+    ctx.font = `700 19px ${FONT}`
     ctx.textBaseline = 'middle'
-    ctx.fillText('https://artem-design.github.io/', -bw / 2 + 156, -bh / 2 + 35)
+    ctx.fillText('forma-studio.ru', -bw / 2 + 156, -bh / 2 + 35)
 
     // Published green pill
     ctx.fillStyle = '#16A34A'

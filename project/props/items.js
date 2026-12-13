@@ -429,7 +429,7 @@ export function drawGlowingLightbulb(ctx, x, y, progress, t) {
 
 /**
  * Scene 3: Browser Window with Real Address Typing:
- * https://oskaaavlad-droid.github.io/svoikastomer/
+ * builder.ubilart.ru
  */
 export function drawBrowserAddressOverlay(ctx, {
   x = 960,
@@ -440,7 +440,7 @@ export function drawBrowserAddressOverlay(ctx, {
   enterPressed = false,
   previewImg = null,
 }) {
-  const fullUrl = 'https://oskaaavlad-droid.github.io/svoikastomer/'
+  const fullUrl = 'builder.ubilart.ru'
   const chars = Math.floor(clamp(typedRatio, 0, 1) * fullUrl.length)
   const visibleUrl = fullUrl.slice(0, chars)
 
@@ -499,13 +499,14 @@ export function drawBrowserAddressOverlay(ctx, {
 
   // Typed URL text + blinking caret
   ctx.fillStyle = '#F8FAFC'
-  ctx.font = `600 22px ${FONT}`
+  ctx.font = `700 24px ${FONT}`
+  ctx.textBaseline = 'middle'
   ctx.fillText(visibleUrl, barX + 48, barY + barH / 2 + 1)
 
   if (typedRatio < 1) {
     const tw = ctx.measureText(visibleUrl).width
     ctx.fillStyle = '#70C0FA'
-    ctx.fillRect(barX + 57 + tw, barY + 12, 3, 24)
+    ctx.fillRect(barX + 54 + tw, barY + 12, 3, 24)
   }
 
   // Enter button badge

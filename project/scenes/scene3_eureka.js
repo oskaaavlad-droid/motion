@@ -4,7 +4,7 @@
  * 0.0..1.75s: Artem stands in clear center-left space (rootX=690) with glowing lightbulb above his head
  *             and UBILART BUILDER thought bubble cleanly to his right (x=1220)!
  * 1.75..2.75s: Artem sprints briskly to his computer desk on the right!
- * 2.75..5.0s: Seated at desk, types exact URL https://oskaaavlad-droid.github.io/svoikastomer/
+ * 2.75..5.0s: Seated at desk, types builder.ubilart.ru -> zooms into real UI!
  *             and camera zooms smoothly into the real UBILART Builder interface!
  */
 
@@ -148,7 +148,7 @@ export function renderScene3(ctx, rig, localT, assets) {
       accent: '#FACC15',
     })
   } else {
-    drawCaptionPill(ctx, 'Открываем https://oskaaavlad-droid.github.io/svoikastomer/', {
+    drawCaptionPill(ctx, 'Открываем builder.ubilart.ru', {
       progress: (localT - 1.8) / 0.28,
       accent: '#7047EF',
     })

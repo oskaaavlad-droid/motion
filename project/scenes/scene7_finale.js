@@ -112,7 +112,7 @@ export function renderScene7(ctx, rig, localT, assets) {
     ctx.restore()
   }
 
-  // Prominent Action URL Pill: https://oskaaavlad-droid.github.io/svoikastomer/
+  // Prominent Action Domain Pill: builder.ubilart.ru
   const urlP = easeOutBack(clamp((localT - 0.68) / 0.48, 0, 1), 1.4)
   if (urlP > 0.01) {
     ctx.save()
@@ -123,23 +123,23 @@ export function renderScene7(ctx, rig, localT, assets) {
     ctx.shadowColor = `rgba(112, 71, 239, ${(0.55 + pulse * 0.3).toFixed(2)})`
     ctx.shadowBlur = 36
 
-    const btnGrad = ctx.createLinearGradient(-410, -44, 410, 44)
+    const btnGrad = ctx.createLinearGradient(-270, -44, 270, 44)
     btnGrad.addColorStop(0, '#7047EF')
     btnGrad.addColorStop(1, '#4F46E5')
     ctx.fillStyle = btnGrad
     ctx.strokeStyle = '#70C0FA'
     ctx.lineWidth = 3
     ctx.beginPath()
-    ctx.roundRect(-420, -44, 840, 88, 44)
+    ctx.roundRect(-275, -44, 550, 88, 44)
     ctx.fill()
     ctx.stroke()
     ctx.shadowBlur = 0
 
     ctx.fillStyle = '#FFFFFF'
-    ctx.font = `800 27px ${FONT}`
+    ctx.font = `800 36px ${FONT}`
     ctx.textAlign = 'center'
     ctx.textBaseline = 'middle'
-    ctx.fillText('https://oskaaavlad-droid.github.io/svoikastomer/', 0, 1)
+    ctx.fillText('builder.ubilart.ru', 0, 1)
     ctx.restore()
   }
 

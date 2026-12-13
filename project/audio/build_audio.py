@@ -444,7 +444,7 @@ def build_master_soundtrack():
     for i, ft in enumerate(np.linspace(14.78, 15.62, 6)):
         place_stereo(sfx_bus, foot_wood[i % len(foot_wood)], float(ft), gain=0.68, pan=-0.1 + i * 0.06)
 
-    # Rapid keyboard typing of https://oskaaavlad-droid.github.io/svoikastomer/ (15.78..17.12s)
+    # Rapid keyboard typing of builder.ubilart.ru (15.78..17.12s)
     for i, kt in enumerate(np.linspace(15.78, 17.10, 18)):
         place_stereo(sfx_bus, key_samples[i % len(key_samples)], float(kt), gain=0.52, pan=-0.15)
 

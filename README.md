@@ -3,7 +3,7 @@
 Готовый рекламный 2D-мультфильм: **`ubilart-builder-commercial.mp4`** (1920×1080 Full HD, 16:9, 30 FPS, 44.0 с, стереозвук H.264 + AAC 48 kHz).
 
 - **Студия:** [Ubilart Production](https://oskaaavlad-droid.github.io/site1/)
-- **Рекламируемый продукт:** [UBILART Builder](https://oskaaavlad-droid.github.io/svoikastomer/)
+- **Рекламируемый продукт:** UBILART Builder (`builder.ubilart.ru`)
 
 ---
 
