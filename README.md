@@ -1,6 +1,8 @@
 # UBILART BUILDER — Рекламный 2D-мультфильм (Ubilart Production)
 
-Готовый рекламный 2D-мультфильм: **`ubilart-builder-commercial.mp4`** (1920×1080 Full HD, 16:9, 30 FPS, 44.0 с, стереозвук H.264 + AAC 48 kHz).
+Готовые рекламные 2D-мультфильмы:
+- **Горизонтальная версия (16:9 Full HD):** **`ubilart-builder-commercial.mp4`** (`1920×1080`, 30 FPS, 44.0 с, стереозвук H.264 + AAC 48 kHz)
+- **Вертикальная Shorts / Reels / TikTok версия (9:16):** **`ubilart-builder-shorts.mp4`** (`1080×1920`, 30 FPS, 44.0 с, нативная вертикальная раскадровка всех 7 сцен, H.264 + AAC 48 kHz)
 
 - **Студия:** [Ubilart Production](https://oskaaavlad-droid.github.io/site1/)
 - **Рекламируемый продукт:** UBILART Builder (`builder.ubilart.ru`)
