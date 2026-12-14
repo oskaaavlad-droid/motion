@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <title>UBILART BUILDER — 2D Animated Commercial</title>
+  <style>
+    @font-face {
+      font-family: 'Rubik';
+      src: url('/project/fonts/rubik-cyrillic-wght-normal.woff2') format('woff2');
+      font-weight: 300 900;
+      font-style: normal;
+      unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+    }
+    @font-face {
+      font-family: 'Rubik';
+      src: url('/project/fonts/rubik-latin-wght-normal.woff2') format('woff2');
+      font-weight: 300 900;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: 'Inter';
+      src: url('/project/fonts/inter-cyrillic-wght-normal.woff2') format('woff2');
+      font-weight: 100 900;
+      font-style: normal;
+      unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+    }
+    @font-face {
+      font-family: 'Inter';
+      src: url('/project/fonts/inter-latin-wght-normal.woff2') format('woff2');
+      font-weight: 100 900;
+      font-style: normal;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 1920px;
+      height: 1080px;
+      overflow: hidden;
+      background: #060612;
+    }
+    canvas {
+      display: block;
+      width: 1920px;
+      height: 1080px;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="stage" width="1920" height="1080"></canvas>
+  <script type="module">
+    import { createDirector, TOTAL_DURATION } from '/project/scenes/director.js'
+
+    const assetMap = {
+      ubb01: '/project/captures/01_editor_open.png',
+      ubb02: '/project/captures/02_projects_menu.png',
+      ubb03: '/project/captures/03_edit_heading.png',
+      ubb04: '/project/captures/04_styled_hero.png',
+      ubb05: '/project/captures/05_sections_panel.png',
+      ubb06: '/project/captures/06_elements_panel.png',
+      ubb07: '/project/captures/07_animation_tab.png',
+      ubb08: '/project/captures/08_preview_modal.png',
+      ubb09: '/project/captures/09_export_modal.png',
+      ubb10: '/project/captures/10_view_source.png',
+      ubb11: '/project/captures/11_published_live_site.png',
+      site1: '/project/captures/12_ubilart_production_site.png',
+    }
+
+    async function loadImages(map) {
+      const out = {}
+      await Promise.all(
+        Object.entries(map).map(
+          ([k, url]) =>
+            new Promise((resolve, reject) => {
+              const img = new Image()
+              img.onload = () => { out[k] = img; resolve() }
+              img.onerror = reject
+              img.src = url
+            })
+        )
+      )
+      return out
+    }
+
+    await document.fonts.ready
+    const assets = await loadImages(assetMap)
+    const canvas = document.getElementById('stage')
+    const ctx = canvas.getContext('2d', { alpha: false })
+    const director = createDirector(assets)
+
+    window.renderAtTime = (t) => {
+      director.renderFrame(ctx, t)
+    }
+    window.TOTAL_DURATION = TOTAL_DURATION
+    window.renderAtTime(0)
+    window.__STAGE_READY__ = true
+  </script>
+</body>
+</html>
